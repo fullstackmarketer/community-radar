@@ -4,8 +4,6 @@
 
 A data-driven approach to content strategy that replaces guesswork with real community signals.
 
----
-
 ## Step 1: Define Your Campaign Theme
 
 Before collecting data, define:
@@ -13,9 +11,9 @@ Before collecting data, define:
 - **Two-tier structure** — Category-defining (educational) vs. product-focused (your solution)
 - **Target audience** — Practitioners, decision-makers, or builders?
 
-**Example:** For an "Agentic AI on Kubernetes" campaign:
-- Tier 1 (Education): "What is agentic AI on K8s, and why does it matter?"
-- Tier 2 (Product): "Running AI agents on EKS: the complete guide"
+**Example:** For a "Serverless vs. Containers" campaign:
+- Tier 1 (Education): "When should you choose serverless over containers?"
+- Tier 2 (Product): "Running serverless workloads on [your platform]: the complete guide"
 
 ---
 
@@ -23,17 +21,15 @@ Before collecting data, define:
 
 Generate 3-6 keyword variations that cover your topic:
 
-```
-Primary term:     "agentic kubernetes"
-Abbreviation:     "agentic k8s"
-Long-tail:        "AI agents kubernetes"
-Branded:          "agentic EKS"
-Conversational:   "agents on kubernetes"
-```
+Primary term:     "serverless containers"
+Abbreviation:     "serverless k8s"
+Long-tail:        "serverless vs containers comparison"
+Branded:          "serverless [your product]"
+Conversational:   "should I use serverless or containers"
 
 **Tips:**
 - Use the platform's search syntax (Reddit/Arctic Shift: `Word1 Word2` = AND)
-- Include abbreviations your audience uses (k8s, EKS, etc.)
+- Include abbreviations your audience uses
 - Start broad, then narrow based on initial results
 
 ---
@@ -62,12 +58,12 @@ Each platform serves a different purpose in your intelligence:
 - **Term performance** — which keyword variations surface the most content?
 
 ### 4b. Theme Extraction
-Categorize threads into themes using keyword signals:
-- **Security / RBAC / Sandboxing** — the gatekeeping concern
+Categorize threads into themes using keyword signals. Common theme categories include:
+- **Security / Access Control** — the gatekeeping concern
 - **Cost / Scaling** — the practical constraint
-- **Agent Frameworks** — the tooling layer
-- **AI SRE / Ops Automation** — the emerging use case
-- **Self-hosting / Homelab** — the DIY community
+- **Tooling / Frameworks** — the ecosystem layer
+- **Automation / Ops** — the emerging use case
+- **Self-hosting / DIY** — the community-driven approach
 
 ### 4c. Pain Point Identification
 Sort by comment count (not upvotes). The most-discussed threads reveal:
@@ -129,17 +125,17 @@ This isn't a one-time exercise. Re-run the collectors monthly to:
 
 ## Example Output
 
-Using this methodology on "Agentic AI + Kubernetes" (Aug 2024–2026):
+Using this methodology on a sample topic (2-year window):
 
 | Source | Threads | Key Insight |
 |--------|---------|-------------|
-| Reddit | 258 | Security is THE gating concern (RBAC +1500% YoY) |
-| HN | 1,102 | Builders want open-source tools, not blog posts |
-| Dev.to | 145 | Tutorial gap on agent sandboxing and EKS deployment |
+| Reddit | 250+ | Security was the #1 gating concern (mentions up 1500% YoY) |
+| HN | 1,100+ | Builders want open-source tools, not blog posts |
+| Dev.to | 145+ | Clear tutorial gap on deployment and sandboxing |
 
 This led to a 12-piece content strategy with clear prioritization, grounded in what the community is actually asking for — not what we assumed they wanted.
 
 ---
 
-*Community Radar — by [Sabari Vasudeo Sawant](https://github.com/sabsawan)*
+*Community Radar — by [Sabari Vasudeo Sawant](https://github.com/fullstackmarketer)*
 *Apache 2.0 Licensed*
